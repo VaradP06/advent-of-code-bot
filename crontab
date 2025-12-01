@@ -13,11 +13,11 @@
 ########################################
 
 # new stars every 30 minutes except for 7:00-7:59
-*/30  0-6,8-23  1-25  12  *  python3 /advent-of-code-bot.py stars
+*/30  0-6,8-23  1-31  12  *  python3 /advent-of-code-bot.py stars
 # new stars 7:30
-30    7         1-25  12  *  python3 /advent-of-code-bot.py stars
+30    7         1-31  12  *  python3 /advent-of-code-bot.py stars
 # 7:00 leaderboard and new stars
-0     7         1-25  12  *  python3 /advent-of-code-bot.py stars leaderboard
+0     7         1-31  12  *  python3 /advent-of-code-bot.py stars leaderboard
 
 ########################################
 #  Every 15 Minutes, Leaderboard at 7  #
