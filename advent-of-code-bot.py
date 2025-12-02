@@ -18,8 +18,11 @@ import json
 import datetime
 import requests
 import logging as log
+from dotenv import load_dotenv
 
 from os.path import exists
+
+load_dotenv()
 
 ################################################################################
 ##                                                                            ##
